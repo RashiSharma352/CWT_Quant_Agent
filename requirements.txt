@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+beautifulsoup4
+apify-client
+scikit-learn
+xgboost
+lightgbm
+sqlite-utils
+python-dotenv
+streamlit
+matplotlib
